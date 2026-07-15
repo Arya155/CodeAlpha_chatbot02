@@ -16,7 +16,7 @@ PulseFit FAQ Bot — ask me anything about your band. Type 'quit' to exit.
 You: how much time to fully charge it
 Bot: Connect the magnetic charging cable to the two pins on the back of the
      band and plug it into any USB port. A full charge takes about 90 minutes.
-Web UI: chat bubbles in the browser at http://127.0.0.1:5000.
+
 
 How it works
 FAQ dataset (faq_data.py) — a list of (question, answer) pairs for a sample product (a fitness band). Swap this with your own product's FAQs.
@@ -58,13 +58,6 @@ pip install -r requirements.txt
 3. Run it
 Terminal chatbot:
 
-bash
-python3 chatbot_cli.py
-Web chat UI:
-
-bash
-python3 app.py
-Then open http://127.0.0.1:5000 in your browser.
 
 Customizing for your own product
 Just edit faq_data.py and replace the FAQS list with your own product's questions and answers:
