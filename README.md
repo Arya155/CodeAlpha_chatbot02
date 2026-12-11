@@ -1,4 +1,6 @@
 # CodeAlpha_chatbot02
+AI FAQ chatbot built with Python and NLP that answers common user questions and matches queries to the most relevant FAQ entry.
+
 A chatbot that answers product FAQs by matching a user's question to the most similar pre-written FAQ using NLP preprocessing and TF-IDF + cosine similarity. Includes both a terminal version and an optional web chat UI.
 
 Built to fulfill Task 2: FAQ Chatbot:
